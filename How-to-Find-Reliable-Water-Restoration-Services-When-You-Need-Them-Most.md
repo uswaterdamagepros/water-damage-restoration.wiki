@@ -45,7 +45,7 @@ A reputable water restoration company will be happy to explain their process in 
 
 •	Repair and restoration: Once the property is fully dry, repairs will be made to restore your home or business to its pre-damaged condition.
 
-6. Get a Written Estimate and Understand the Costs
+### 6. Get a Written Estimate and Understand the Costs
 
 When choosing an emergency water damage restoration company, it’s important to request a detailed written estimate before any work begins. The estimate should outline the full scope of work, including the costs for water extraction, drying, cleaning, repairs, and any other necessary services.
 
